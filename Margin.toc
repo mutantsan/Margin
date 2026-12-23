@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: |cffc9a25aMargin|r
+## Notes: What your professions can craft for the most profit right now, priced from Auctionator's scans.
+## Author: mutantsan
+## Version: 0.1.0
+## Dependencies: Auctionator
+## SavedVariables: MarginDB
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## AddonCompartmentFunc: Margin_OnCompartmentClick
+
+Libs\LibStub\LibStub.lua
+Libs\LibAHTab\LibAHTab.lua
+Core.lua
+Recipes.lua
+Prices.lua
+Panel.lua
+UI.lua
